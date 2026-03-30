@@ -1,5 +1,4 @@
-# CS 370 - Pirate Intelligent Agent
-**Kester Nkese | Southern New Hampshire University | CS 370**
+Pirate Intelligent Agent
 
 ## Project Overview
 
