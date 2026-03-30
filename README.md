@@ -68,5 +68,4 @@ about the limitations of the model — for example, acknowledging that the agent
 
 ---
 
-*Note: GitHub Copilot (Claude Sonnet 4.6) was used to assist with code implementation 
-and README drafting in this project.*
+
